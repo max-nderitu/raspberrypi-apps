@@ -8,9 +8,3 @@ services:
         - "8642:8642"
       volumes:
         - ~/.hermes:/opt/data
-      networks:
-        - hermes-net
-
-networks:
-  hermes-net:
-    driver: bridge
