@@ -6,6 +6,7 @@ services:
       command: gateway run
       environment:
         - HERMES_DASHBOARD=1
+        - HERMES_DASHBOARD_HOST=raspberrypi.local
       ports:
         - "8642:8642"
         - "9119:9119"
