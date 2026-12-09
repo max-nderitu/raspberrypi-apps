@@ -1,5 +1,7 @@
 services:
     hermes:
+      labels:
+      - com.centurylinklabs.watchtower.enable=true
       image: nousresearch/hermes-agent:latest
       container_name: hermes
       restart: unless-stopped
